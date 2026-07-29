@@ -1,7 +1,7 @@
 ---
 title: The Representation Is the Product
 summary: Four ideas behind modern multimodal image and video understanding — and why none of them are new.
-date: 2026-07-30
+date: 2026-07-29
 
 authors:
   - me
