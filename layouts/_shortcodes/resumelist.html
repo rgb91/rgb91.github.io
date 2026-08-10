@@ -1,0 +1,77 @@
+{{/*
+  resumelist — lists every file in a folder under `static/` at build time.
+
+  Usage:
+    {{< resumelist >}}                              lists static/uploads
+    {{< resumelist dir="static/uploads" ext="pdf" >}}  restrict folder / extension
+
+  Files are read with os.ReadDir at build time, so dropping a new PDF into
+  static/uploads/ and rebuilding is all that's needed — no edits here.
+*/}}
+
+{{- $dir := .Get "dir" | default "static/uploads" -}}
+{{- $ext := lower (.Get "ext" | default "") -}}
+{{- $base := strings.TrimPrefix "static/" $dir -}}
+
+{{- $entries := slice -}}
+{{- with try (os.ReadDir $dir) -}}
+  {{- with .Err -}}
+    {{- errorf "resumelist: cannot read %q: %s" $dir . -}}
+  {{- else -}}
+    {{- range .Value -}}
+      {{- $name := .Name -}}
+      {{- if and (not .IsDir) (not (hasPrefix $name ".")) -}}
+        {{- $this_ext := lower (strings.TrimPrefix "." (path.Ext $name)) -}}
+        {{- if or (eq $ext "") (eq $this_ext $ext) -}}
+          {{- $entries = $entries | append (dict
+              "name" $name
+              "ext" $this_ext
+              "size" .Size
+              "mod" .ModTime
+              "url" (relURL (path.Join $base (replace $name " " "%20")))
+          ) -}}
+        {{- end -}}
+      {{- end -}}
+    {{- end -}}
+  {{- end -}}
+{{- end -}}
+
+{{- $entries = sort $entries "mod" "desc" -}}
+
+<div class="not-prose my-6" data-pagefind-ignore>
+  {{- if $entries }}
+  <div class="overflow-x-auto rounded-lg border border-slate-200 dark:border-slate-700">
+    <table class="w-full text-left text-sm">
+      <thead class="bg-slate-50 dark:bg-slate-800 text-slate-600 dark:text-slate-300">
+        <tr>
+          <th class="px-4 py-2 font-semibold">File</th>
+          <th class="px-4 py-2 font-semibold whitespace-nowrap">Size</th>
+          <th class="px-4 py-2 font-semibold whitespace-nowrap">Last modified</th>
+        </tr>
+      </thead>
+      <tbody class="divide-y divide-slate-200 dark:divide-slate-700">
+        {{- range $entries }}
+        {{- $kb := div (float .size) 1024.0 -}}
+        <tr class="hover:bg-slate-50 dark:hover:bg-slate-800/50">
+          <td class="px-4 py-2">
+            <a href="{{ .url }}" class="font-medium text-primary-600 dark:text-primary-400 hover:underline" download>{{ .name }}</a>
+            <span class="ml-2 rounded bg-slate-100 dark:bg-slate-700 px-1.5 py-0.5 text-xs uppercase text-slate-500 dark:text-slate-300">{{ .ext }}</span>
+          </td>
+          <td class="px-4 py-2 whitespace-nowrap text-slate-500 dark:text-slate-400">
+            {{- if lt $kb 1024.0 }}{{ printf "%.0f KB" $kb }}{{ else }}{{ printf "%.1f MB" (div $kb 1024.0) }}{{ end -}}
+          </td>
+          <td class="px-4 py-2 whitespace-nowrap text-slate-500 dark:text-slate-400">
+            {{ .mod | time.Format "2 Jan 2006" }}
+          </td>
+        </tr>
+        {{- end }}
+      </tbody>
+    </table>
+  </div>
+  <p class="mt-3 text-xs text-slate-500 dark:text-slate-400">
+    {{ len $entries }} file{{ if ne (len $entries) 1 }}s{{ end }} in <code>{{ $dir }}/</code>
+  </p>
+  {{- else }}
+  <p class="text-slate-500 dark:text-slate-400">No files found in <code>{{ $dir }}/</code>.</p>
+  {{- end }}
+</div>

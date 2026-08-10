@@ -39,12 +39,30 @@ sections:
         shape: circle # Options: circle (default), square, rounded
   - block: markdown
     content:
+      title: '📰 Recent News'
+      subtitle: ''
+      # HOW TO UPDATE: add the newest item at the TOP of the list below, in the same
+      # `- **Month Year** — text` format. Keep roughly the 6–8 most recent items and
+      # delete older ones from the bottom. Links use Markdown: [text](https://url).
+      text: |-
+        - **Jul 2026** — Invited talk, *Multimodal Video and Image Understanding*, at Curtin University, Australia.
+        - **Jun 2026** — Invited talk, *Facial Deepfake Detection in the Open-Set Paradigm*, at the CVPR 2026 PPMisDet workshop.
+        - **May 2026** — Joined the [Augmented Human Lab](https://ahlab.org/) at NUS as a Post-doctoral Research Fellow, after two years at TikTok.
+        - **2026** — Two papers accepted at **ACM SIGKDD 2026** — one in the main proceedings on dynamic content moderation in livestreams, one in the Applied Data Science track on large-scale video deduplication.
+        - **2026** — *Nostalgic appeal in prosocial deepfakes of deceased and living artists* accepted at **Behaviour & Information Technology**.
+        - **2026** — *Resurrecting historical figures: The persuasive power of deepfakes versus text-based first-person narratives* accepted at **Mass Communication and Society**.
+        - **2026** — *Beyond deepfake vs real: Facial deepfake detection in the open-set paradigm* published at the **CVPR 2026** workshops.
+        - **Nov 2025** — Joined **NexZ** as a part-time Founding Engineer, building an enterprise AI engine for workflow automation.
+    design:
+      columns: '1'
+  - block: markdown
+    content:
       title: '📚 My Research'
       subtitle: ''
       text: |-
         My research explores the intersection of computer vision, multimodal content understanding and biometric security. During my PhD at the National University of Singapore, I developed algorithms to assess AI-generated content (AIGC) while also conducting interdisciplinary studies on how manipulated media impacts audience perception and digital literacy. 
         
-        My academic works published in top-tier venues like ICCV, KDD, and Pattern Recognition, are deeply driven by practical, real-life AI/ML challenges. At TikTok, I translate these foundational research ideas into production-scale multimodal AI systems, designing robust computer vision and retrieval pipelines to safeguard high-volume livestreaming environments.
+        My academic works published in top-tier venues like ICCV, KDD, and Pattern Recognition, are deeply driven by practical, real-life AI/ML challenges. At TikTok, I translated these foundational research ideas into production-scale multimodal AI systems, designing robust computer vision and retrieval pipelines to safeguard high-volume livestreaming environments. I now build multimodal small language model interfaces and explainable human-robot interaction systems at the Augmented Human Lab, NUS.
 
         Feel free reach out to collaborate 😃
     design:

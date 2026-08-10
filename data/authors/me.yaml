@@ -12,19 +12,26 @@ postnominals:
   - PhD
 status:
   icon: "☕️"
-role: Machine Learning Research Fellow
+role: Post-doctoral Research Fellow
 bio: |
-  Sanjay is an AI researcher specializing in Multimodal Video Understanding, 
-  Computer Vision, Deepfakes, and Agentic AI. He is working in the Augmented Human Lab 
-  (AHLab) at the National University of Singapore (NUS) as a Research Fellow. 
-  Previously he was working as a Machine Learning Engineer at TikTok, where he tackled 
-  complex multimodal video understanding and content matching problems. 
-  Sanjay holds a PhD from the Department of Computer Science at NUS, with focus on 
-  analysis of Deepfakes.
+  Sanjay is an AI researcher working on multimodal learning, synthetic media analysis,
+  and human-centred decision support. He is a Post-doctoral Research Fellow at the
+  Augmented Human Lab (AHLab), National University of Singapore (NUS), where he builds
+  context-aware multimodal Small Language Model (SLM) interfaces and explainable
+  Human-Robot Interaction (HRI) systems for real-time decision support in high-risk
+  scenarios. He also serves part-time as a Founding Engineer at NexZ, building an
+  enterprise AI engine for workflow automation.
+  Previously he spent two years at TikTok (ByteDance) as a Machine Learning Engineer in
+  Content Intelligence, shipping large-scale video deduplication and real-time
+  moderation systems for TikTok LIVE. Sanjay holds a PhD in Computer Science from NUS
+  (2024), with a thesis on digital face synthesis and deepfake analysis, and has 24
+  peer-reviewed publications across computer vision, biometric security, and
+  behavioural science.
 
 affiliations:
   - name: Augmented Human Lab (NUS)
     url: https://ahlab.org/
+  - name: NexZ Pty. Ltd.
 
 links:
   - icon: at-symbol
@@ -42,8 +49,9 @@ links:
 interests:
   - Multimodal Video Understanding
   - Computer Vision
-  - Large Language Models
+  - Large & Small Language Models
   - Digital Face Synthesis
+  - Human-Robot Interaction
 
 education:
   - degree: PhD Computer Science
@@ -66,26 +74,91 @@ education:
     end: 2014-03-30
 
 experience:
-  - role: Research Fellow
-    org: Augmented Human Lab (NUS)
-    start: 2024-08-11
+  - role: Post-doctoral Research Fellow
+    org: Augmented Human Lab, National University of Singapore
+    start: 2026-05-01
     summary: |
-      Multimodal AI systems for Human-Robot-Interactions (HRI).
-  - role: Machine Learning Engineer
-    org: TikTok
-    start: 2024-07-22
-    summary: |
-      Leading research on multimodal AI systems.
+      Developing a context-aware, multimodal Small Language Model (SLM) interface for
+      real-time, privacy-preserving decision support in high-risk scenarios. Leading the
+      design and deployment of an explainable Human-Robot Interaction (HRI) system to
+      improve operator task accuracy and reduce cognitive load during critical missions.
+      Leads a team of five researchers and engineers and contributes to competitive
+      research grant proposals.
     # button:
     #   text: View portfolio
     #   url: /
     #   icon: hero/arrow-down-tray
-  - role: Research Associate
-    org: National University of Singapore
-    start: 2024-01-01
-    end: 2024-07-21
+  - role: Founding Engineer (part-time)
+    org: NexZ Pty. Ltd., Australia
+    start: 2025-11-01
     summary: |
-      Research on Deepfake analysis and detection models.
+      Building an enterprise AI engine for workflow automation: RAG-based retrieval over
+      vector databases to ground LLM responses in private organisational data, a hybrid
+      multimodal-LLM framework supporting both local and remote models, and scalable
+      pipelines for vector synchronisation and semantic search.
+  - role: Machine Learning Engineer, Content Intelligence
+    org: TikTok Pte. Ltd. (ByteDance)
+    start: 2024-07-01
+    end: 2026-05-01
+    summary: |
+      Developed and maintained large-scale video deduplication services supporting
+      real-time content moderation on TikTok LIVE. Designed and deployed computer vision
+      and multimodal models for duplicate and near-duplicate detection across visual,
+      audio, and textual signals, and built scalable inference and retrieval pipelines
+      over high-volume livestream data. This work is published as two KDD 2026 papers.
+  - role: Research Associate
+    org: Department of Computer Science, National University of Singapore
+    start: 2024-01-01
+    end: 2024-07-01
+    summary: |
+      Research under the iGyro (Information Gyroscope) project on detecting and assessing
+      AI-generated and manipulated visual media. Developed algorithms for analysing
+      deepfakes and AIGC content, and led dataset construction, experimental evaluation,
+      and manuscript preparation for peer-reviewed venues.
+  - role: Research Assistant
+    org: Centre for Trusted Internet and Community, National University of Singapore
+    start: 2022-05-01
+    end: 2024-01-01
+    summary: |
+      Interdisciplinary project *Deep and Cheap-Fakes — Effects on Audience's Attitudes,
+      Knowledge, and Literacy*, joint between computer science and communications
+      research. Produced large-scale curated deepfake datasets used as controlled stimuli
+      in audience studies on media perception and literacy, underpinning four journal
+      articles in communication and behavioural science venues.
+  - role: Research Intern
+    org: ByteDance
+    start: 2021-05-01
+    end: 2021-07-01
+    summary: |
+      Contributed to a TikTok video duplication detection project using
+      transformer-based model variants and image-matching algorithms for large-scale
+      video similarity analysis.
+  - role: Research Engineer (part-time)
+    org: Invigilo Technologies
+    start: 2020-06-01
+    end: 2022-04-01
+    summary: |
+      Computer vision solutions for automated safety-violation detection on construction
+      sites: object detection, multi-object tracking, human action recognition, pose
+      estimation, and proximity analysis. Contributed to end-to-end deployment of
+      vision-based monitoring systems in real-world industrial environments.
+  - role: Assistant Professor
+    org: Dept. of CSE, University of Asia Pacific
+    start: 2017-10-01
+    end: 2018-07-01
+    summary: |
+      Full teaching, curriculum design, and final-year project supervision load.
+      Supervised three final-year project groups, guiding one to a peer-reviewed
+      publication.
+  - role: Lecturer
+    org: Dept. of CSE, United International University
+    start: 2014-07-01
+    end: 2017-09-01
+    summary: |
+      Core teaching across theory and programming modules; contributed to departmental
+      curriculum development and undergraduate academic mentoring. Initiated a
+      bioinformatics/machine-learning collaboration that produced four peer-reviewed
+      journal and conference papers.
 
 skills:
   - name: Technical Skills
@@ -111,8 +184,13 @@ languages:
     label: Native
   
 awards:
-  - title: Teaching Honors List
-    awarder: National University of Singapore
-    date: "2021-12-01"
-    summary: Awarded for excellet teaching in tutorials during PhD.
+  - title: Teaching Assistant Honors' List
+    awarder: Dept. of Computer Science, School of Computing, NUS
+    date: "2022-12-01"
+    summary: Awarded for excellent teaching in tutorials during PhD.
     icon: hero/trophy
+  - title: NUS PhD Research Scholarship
+    awarder: National University of Singapore
+    date: "2018-08-01"
+    summary: Full scholarship supporting PhD research, 2018–2022.
+    icon: hero/academic-cap
