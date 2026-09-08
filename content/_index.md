@@ -41,18 +41,33 @@ sections:
     content:
       title: '📰 Recent News'
       subtitle: ''
-      # HOW TO UPDATE: add the newest item at the TOP of the list below, in the same
-      # `- **Month Year** — text` format. Keep roughly the 6–8 most recent items and
-      # delete older ones from the bottom. Links use Markdown: [text](https://url).
+      # HOW TO UPDATE: add the newest item at the TOP of the first <ul> (visible list),
+      # in the same `<li><strong>Month Year</strong> — text</li>` format. This block is
+      # raw HTML (needed for the collapsible <details>), so Markdown syntax is NOT
+      # processed inside it — use real tags: <em>...</em>, <strong>...</strong>,
+      # <a href="https://url">text</a>. Keep the visible list to ~7-8 items — when it
+      # grows past that, move the oldest visible item down into the <ul> inside
+      # <details> (the collapsed "earlier news" list) rather than deleting it.
       text: |-
-        - **Jul 2026** — Invited talk, *Multimodal Video and Image Understanding*, at Curtin University, Australia.
-        - **Jun 2026** — Invited talk, *Facial Deepfake Detection in the Open-Set Paradigm*, at the CVPR 2026 PPMisDet workshop.
-        - **May 2026** — Joined the [Augmented Human Lab](https://ahlab.org/) at NUS as a Post-doctoral Research Fellow, after two years at TikTok.
-        - **2026** — Two papers accepted at **ACM SIGKDD 2026** — one in the main proceedings on dynamic content moderation in livestreams, one in the Applied Data Science track on large-scale video deduplication.
-        - **2026** — *Nostalgic appeal in prosocial deepfakes of deceased and living artists* accepted at **Behaviour & Information Technology**.
-        - **2026** — *Resurrecting historical figures: The persuasive power of deepfakes versus text-based first-person narratives* accepted at **Mass Communication and Society**.
-        - **2026** — *Beyond deepfake vs real: Facial deepfake detection in the open-set paradigm* published at the **CVPR 2026** workshops.
-        - **Nov 2025** — Joined **NexZ** as a part-time Founding Engineer, building an enterprise AI engine for workflow automation.
+        <ul>
+        <li><strong>Sept 2026</strong> — Invited talk, <em>Multimodal AI</em>, at Brac University.</li>
+        <li><strong>Sept 2026</strong> — Served as a reviewer for the NeurIPS 2026 GlobalSouthAI workshop.</li>
+        <li><strong>Aug 2026</strong> — Paper accepted at the ACM MM 2026 IMPACT workshop.</li>
+        <li><strong>Aug 2026</strong> — Served as a reviewer for the ACM MM 2026 IMPACT workshop.</li>
+        <li><strong>Jul 2026</strong> — Invited talk, <em>Multimodal Video and Image Understanding</em>, at Curtin University, Australia.</li>
+        <li><strong>Jun 2026</strong> — Invited talk, <em>Facial Deepfake Detection in the Open-Set Paradigm</em>, at the CVPR 2026 PPMisDet workshop.</li>
+        <li><strong>May 2026</strong> — Joined the <a href="https://ahlab.org/">Augmented Human Lab</a> at NUS as a Post-doctoral Research Fellow, after two years at TikTok.</li>
+        <li><strong>2026</strong> — Two papers accepted at <strong>ACM SIGKDD 2026</strong> — one in the main proceedings on dynamic content moderation in livestreams, one in the Applied Data Science track on large-scale video deduplication.</li>
+        </ul>
+        <details class="mt-2">
+        <summary class="cursor-pointer select-none text-primary-600 dark:text-primary-400 hover:underline">Show earlier news</summary>
+        <ul class="mt-2">
+        <li><strong>2026</strong> — <em>Nostalgic appeal in prosocial deepfakes of deceased and living artists</em> accepted at <strong>Behaviour &amp; Information Technology</strong>.</li>
+        <li><strong>2026</strong> — <em>Resurrecting historical figures: The persuasive power of deepfakes versus text-based first-person narratives</em> accepted at <strong>Mass Communication and Society</strong>.</li>
+        <li><strong>2026</strong> — <em>Beyond deepfake vs real: Facial deepfake detection in the open-set paradigm</em> published at the <strong>CVPR 2026</strong> workshops.</li>
+        <li><strong>Nov 2025</strong> — Joined <strong>NexZ</strong> as a part-time Founding Engineer, building an enterprise AI engine for workflow automation.</li>
+        </ul>
+        </details>
     design:
       columns: '1'
   - block: markdown
