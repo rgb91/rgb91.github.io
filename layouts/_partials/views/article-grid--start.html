@@ -1,0 +1,7 @@
+{{/* Override of blox-tailwind views/article-grid--start.html.
+     Upstream caps a single-item list at max-w-[500px]; we always use max-w-screen-lg
+     so the blog list is ~2x wider. */}}
+{{ $columns := .config.columns | default 2 }}
+{{/* NOTE: dynamic `md:grid-cols-{{$columns}}` class requires Tailwind exception */}}
+<div class="container px-8 mx-auto xl:px-5 py-5 lg:py-8 max-w-screen-lg">
+  <div class="grid gap-10 md:grid-cols-{{$columns}} lg:gap-10">

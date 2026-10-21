@@ -1,5 +1,6 @@
 ---
 title: 'An example conference paper'
+draft: true # template demo content, hidden from the site; kept as a front-matter reference
 
 # Authors
 # If you created a profile for a user (e.g. the default `me` user), write the username (folder name) here

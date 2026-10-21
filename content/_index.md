@@ -14,15 +14,30 @@ sections:
     content:
       # Choose a user profile to display (a folder name within `content/authors/`)
       username: me
-      text: ''
+      # Homepage bio, rendered as Markdown (blank line = new paragraph).
+      # Overrides the plain-text `bio` in data/authors/me.yaml, which is still
+      # used for the author card on blog posts.
+      text: |-
+        I am an AI researcher working on multimodal learning, synthetic media analysis,
+        and human-centred decision support. I am a Post-doctoral Research Fellow at the
+        Augmented Human Lab (AHLab), National University of Singapore (NUS), where I build
+        context-aware multimodal Small Language Model (SLM) interfaces and explainable
+        Human-AI Interaction systems for real-time decision support in high-risk
+        scenarios. I also serve part-time as a Founding Engineer at NexZ, building an
+        enterprise AI engine for workflow automation.
+
+        Previously I spent two years at TikTok (ByteDance) as a Machine Learning Engineer in
+        Content Intelligence, shipping large-scale video deduplication and real-time
+        moderation systems for TikTok LIVE. I hold a PhD in Computer Science from NUS
+        (2024), with a thesis on digital face synthesis and deepfake analysis.
       # Show a call-to-action button under your biography? (optional)
       button:
-        text: Download CV
+        text: Download Resume
         url: uploads/Resume_Sanjay_Saha.pdf
       headings:
-        about: ''
-        education: ''
-        interests: ''
+        about: "Hi! I'm Sanjay ..."
+        education: 
+        interests: Research Interests
     design:
       # Use the new Gradient Mesh which automatically adapts to the selected theme colors
       background:
@@ -50,6 +65,7 @@ sections:
       # <details> (the collapsed "earlier news" list) rather than deleting it.
       text: |-
         <ul>
+        <li><strong>Oct 2026</strong> — Served as a reviewer for the BMVC 2026 GlobalSouthCV workshop.</li>
         <li><strong>Sept 2026</strong> — Invited talk, <em>Multimodal AI</em>, at Brac University.</li>
         <li><strong>Sept 2026</strong> — Served as a reviewer for the NeurIPS 2026 GlobalSouthAI workshop.</li>
         <li><strong>Aug 2026</strong> — Paper accepted at the ACM MM 2026 IMPACT workshop.</li>
@@ -57,11 +73,11 @@ sections:
         <li><strong>Jul 2026</strong> — Invited talk, <em>Multimodal Video and Image Understanding</em>, at Curtin University, Australia.</li>
         <li><strong>Jun 2026</strong> — Invited talk, <em>Facial Deepfake Detection in the Open-Set Paradigm</em>, at the CVPR 2026 PPMisDet workshop.</li>
         <li><strong>May 2026</strong> — Joined the <a href="https://ahlab.org/">Augmented Human Lab</a> at NUS as a Post-doctoral Research Fellow, after two years at TikTok.</li>
-        <li><strong>2026</strong> — Two papers accepted at <strong>ACM SIGKDD 2026</strong> — one in the main proceedings on dynamic content moderation in livestreams, one in the Applied Data Science track on large-scale video deduplication.</li>
         </ul>
         <details class="mt-2">
         <summary class="cursor-pointer select-none text-primary-600 dark:text-primary-400 hover:underline">Show earlier news</summary>
         <ul class="mt-2">
+        <li><strong>2026</strong> — Two papers accepted at <strong>ACM SIGKDD 2026</strong> — one in the main proceedings on dynamic content moderation in livestreams, one in the Applied Data Science track on large-scale video deduplication.</li>
         <li><strong>2026</strong> — <em>Nostalgic appeal in prosocial deepfakes of deceased and living artists</em> accepted at <strong>Behaviour &amp; Information Technology</strong>.</li>
         <li><strong>2026</strong> — <em>Resurrecting historical figures: The persuasive power of deepfakes versus text-based first-person narratives</em> accepted at <strong>Mass Communication and Society</strong>.</li>
         <li><strong>2026</strong> — <em>Beyond deepfake vs real: Facial deepfake detection in the open-set paradigm</em> published at the <strong>CVPR 2026</strong> workshops.</li>

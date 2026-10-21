@@ -1,5 +1,6 @@
 ---
 title: "An example journal article"
+draft: true # template demo content, hidden from the site; kept as a front-matter reference
 authors:
 - me
 - Robert Ford

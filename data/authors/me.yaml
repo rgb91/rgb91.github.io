@@ -14,16 +14,16 @@ status:
   icon: "☕️"
 role: Post-doctoral Research Fellow
 bio: |
-  Sanjay is an AI researcher working on multimodal learning, synthetic media analysis,
-  and human-centred decision support. He is a Post-doctoral Research Fellow at the
-  Augmented Human Lab (AHLab), National University of Singapore (NUS), where he builds
+  I am an AI researcher working on multimodal learning, synthetic media analysis,
+  and human-centred decision support. I am a Post-doctoral Research Fellow at the
+  Augmented Human Lab (AHLab), National University of Singapore (NUS), where I build
   context-aware multimodal Small Language Model (SLM) interfaces and explainable
-  Human-Robot Interaction (HRI) systems for real-time decision support in high-risk
-  scenarios. He also serves part-time as a Founding Engineer at NexZ, building an
-  enterprise AI engine for workflow automation.
-  Previously he spent two years at TikTok (ByteDance) as a Machine Learning Engineer in
+  Human-AI Interaction systems for real-time decision support in high-risk
+  scenarios. I also serve part-time as a Founding Engineer at NexZ, building an
+  enterprise AI engine for workflow automation. 
+  Previously I spent two years at TikTok (ByteDance) as a Machine Learning Engineer in
   Content Intelligence, shipping large-scale video deduplication and real-time
-  moderation systems for TikTok LIVE. Sanjay holds a PhD in Computer Science from NUS
+  moderation systems for TikTok LIVE. I hold a PhD in Computer Science from NUS
   (2024), with a thesis on digital face synthesis and deepfake analysis.
 
 affiliations:
@@ -49,27 +49,30 @@ interests:
   - Computer Vision
   - Large & Small Language Models
   - Digital Face Synthesis
-  - Human-Robot Interaction
+  - Human-AI interactions
 
 education:
   - degree: PhD Computer Science
     institution: National University of Singapore
     start: 2019-01-01
     end: 2024-12-18
+    year: 2019 – 2024 # shown on homepage instead of start/end
     summary: |
       Thesis on Digital Face Synthesis: Safeguarding Against Threats. Published papers in ICCV, WACV, IJCB.
     button:
       text: Download dissertation
       url: https://www.proquest.com/openview/aafc00c1a3d248ed88f9fd3c054ebd8a/1?pq-origsite=gscholar&cbl=2026366&diss=y
       icon: hero/arrow-down-tray
-  - degree: MS Computer Science
+  - degree: MS Computer Science and Engineering
     institution: University of Dhaka
     start: 2015-01-01
     end: 2016-06-30
+    year: 2015 – 2016
   - degree: BS Computer Science and Engineering
     institution: University of Dhaka
     start: 2010-01-01
     end: 2014-03-30
+    year: 2010 – 2014
 
 experience:
   - role: Post-doctoral Research Fellow

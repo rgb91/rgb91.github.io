@@ -1,5 +1,6 @@
 ---
 title: "An example preprint / working paper"
+draft: true # template demo content, hidden from the site; kept as a front-matter reference
 authors:
 - me
 date: "2019-04-07T00:00:00Z"
