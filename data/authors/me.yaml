@@ -43,6 +43,8 @@ links:
     url: https://scholar.google.com/citations?user=prPfgTIAAAAJ&hl=en
   - icon: academicons/orcid
     url: https://orcid.org/0009-0003-5386-0768
+  - icon: academicons/scopus
+    url: https://www.scopus.com/authid/detail.uri?authorId=57215525420
 
 interests:
   - Multimodal Video Understanding
