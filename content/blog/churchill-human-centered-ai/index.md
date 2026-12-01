@@ -28,6 +28,8 @@ build:
 
 Prof. Elizabeth Churchill gave a talk on 24 November 2026, during her week-long visit to NUS. She is [Professor and founding Department Chair of Human-Computer Interaction at MBZUAI](https://mbzuai.ac.ae/study/faculty/elizabeth-churchill/) in Abu Dhabi, UAE. She spoke about human-centered AI and how people and AI can work well together. These are my notes from the talk.
 
+You can [watch the full talk on YouTube](https://www.youtube.com/watch?v=ypxNLdXbEkY). Thanks to Praveen Sasikumar for recording the talk and sharing the video.
+
 *Disclaimer: This post was written with assistance from AI, based on draft notes I took during the talk.*
 
 ---
